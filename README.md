@@ -6,3 +6,4 @@ https://raw.githubusercontent.com/faragate/sub/refs/heads/main/FaraGATE#@FaraGAT
 ```
 کروه های کانفیگ تلگرام - آپدیت 24 ساعت
 [`گروه کانفیگ اول`](https://t.me/GozarYab) , [`گروه کانفیگ دوم`](https://t.me/Pingmide)
+قدرت گرفته توسط تیم اینترنت آزاد - @FaraGATE
