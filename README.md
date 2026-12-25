@@ -1,3 +1,6 @@
+
+GitHub last commit MIT license GitHub stars Update Configs GitHub repo size
+
 هر 3 ساعت لینک ساب بروز رسانی میشه
 <br>
 کافیه لینک ساب در برنامه v2box یا happ قرار دهید.
